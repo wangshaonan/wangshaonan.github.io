@@ -4,7 +4,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-You can find a full list of my articles and preprints on <ins>[my Google Scholar profile](https://scholar.google.com/citations?user=ydFT-G8AAAAJ&hl=en)</ins>.
+You can find a full list of my articles and preprints on <ins>[my Google Scholar profile](https://scholar.google.com/citations?hl=en&user=ktOn51sAAAAJ)</ins>.
 
 ### Preprints
 - **Shaonan Wang**, Jingyuan Sun, Yunhao Zhang, Nan Lin, Marie-Francine Moens, and Chengqing Zong. "Computational Models to Study Language Processing in the Human Brain: A Survey." arXiv preprint arXiv:2403.13368 (2024).
